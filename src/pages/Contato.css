@@ -1,0 +1,132 @@
+/* Fundo azul claro da página */
+body {
+  background: #0470fd;
+  font-family: Inter, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.Coluna {
+  display: flex;
+  align-items: flex-start; /* alinha no topo (pode trocar pra center se quiser centralizar verticalmente) */
+  justify-content: center; /* centraliza no meio da tela */
+  gap: 30px; /* espaço entre o título e o card */
+  padding: 40px;
+}
+.Text{
+  font-size: 15px;
+  width: 40%;
+}
+
+/* Card centralizado */
+.contato-container {
+  background: #b5ddec;
+  max-width: 620px;
+  margin: 60px auto;
+  padding: 36px;
+  border-radius: 14px;
+  box-shadow: 0px 4px 22px rgba(0, 0, 0, 0.06);
+  box-sizing: border-box;
+  border: 1px solid #aef353;
+  color: #000000f0;
+  gap: 20px;
+}
+
+/* Título */
+.contato-container h2 {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1E293B;
+  margin-bottom: 28px;
+  gap: 30px;
+}
+
+/* Linha com nome + e-mail */
+.contato-row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+/* Campo individual */
+.contato-field {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+label {
+  font-size: 14px;
+  color: #000000;
+  margin-bottom: 6px;
+}
+
+/* Inputs, selects e textarea */
+input, select, textarea {
+  padding: 13px 14px;
+  border-radius: 10px;
+  border: 1px solid #CBD5E1;
+  font-size: 15px;
+  background: #ffffff;
+  outline: none;
+  transition: 0.15s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #3B82F6;
+  box-shadow: 0px 0px 0px 3px rgba(59, 130, 246, 0.25);
+}
+
+/* Select com setinha personalizada */
+select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='%23667' viewBox='0 0 20 20'%3E%3Cpath d='M5.23 7.21a.75.75 0 011.06.02L10 10.94l3.71-3.71a.75.75 0 111.06 1.06l-4.24 4.24a.75.75 0 01-1.06 0L5.21 8.29a.75.75 0 01.02-1.08z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+}
+
+/* Textarea */
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* Checkbox */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 26px;
+  font-size: 14px;
+  color: #000000;
+}
+
+.checkbox input {
+  width: 18px;
+  height: 18px;
+}
+
+/* Botão */
+button {
+  width: 100%;
+  background: #1D4ED8;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background: #2563EB;
+}
+
+/* Responsividade */
+@media (max-width: 600px) {
+  .row {
+    flex-direction: column;
+  }
+}
